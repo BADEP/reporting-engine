@@ -1,12 +1,12 @@
-<?xml version="1.0" encoding="utf-8" ?>
+<?xml version="1.0" encoding="UTF-8" ?>
 <!-- Copyright 2025 Moduon Team
      License LGPL-3.0 or later (https://www.gnu.org/licenses/lgpl). -->
 <odoo>
     <template id="footer_html_template">
         <div
             t-if="not is_html_empty(footer_html)"
-            t-out="footer_html"
             class="mb-2 mt-1 w-100"
+            t-out="footer_html"
         />
     </template>
 
