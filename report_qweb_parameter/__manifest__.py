@@ -6,8 +6,8 @@
     "version": "20.0.1.0.0",
     "license": "AGPL-3",
     "summary": (
-        "Add new parameters for qweb templates in order to reduce field length "
-        "and check minimal length"
+        "Add new parameters for qweb templates in order to reduce field length and "
+        "check minimal length"
     ),
     "author": "Creu Blanca, Odoo Community Association (OCA)",
     "website": "https://github.com/OCA/reporting-engine",
