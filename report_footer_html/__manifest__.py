@@ -4,7 +4,7 @@
 {
     "name": "Report Footer HTML",
     "summary": "Show HTML content in desired Footer Reports",
-    "version": "19.0.1.0.0",
+    "version": "20.0.1.0.0",
     "development_status": "Alpha",
     "category": "Tools",
     "website": "https://github.com/OCA/reporting-engine",
